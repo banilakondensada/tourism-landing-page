@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mabini Tourism - Places to Visit</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" 
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" 
+        crossorigin=""/>
+</head>
+<body>
+  <!-- Header -->
+  <header id="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"></div>
+        <span>Mabini</span>
+      </a>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
+      
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="places.html" class="active">Places to Visit</a></li>
+          <li><a href="overview.html">Overview</a></li>
+          <li><a href="things.html">Things to Do</a></li>
+          <li><a href="info.html">Info</a></li>
+        </ul>
+      </nav>
+      
+      <div class="login">
+        <button onclick="location.href='signin.html'">Sign In</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg" style="background-image: url('img/plaza.jpg')"></div>
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content">
+      <h1>Explore Top Destinations in Mabini</h1>
+      <p>Discover breathtaking resorts, diving spots, and hidden gems in Batangas' coastal paradise</p>
+      <div class="hero-btns">
+        <a href="#destinations" class="btn">View Resorts</a>
+        <a href="#restaurants" class="btn btn-secondary">Food & Drinks</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Destinations -->
+  <section class="featured-destinations" id="destinations">
+    <div class="container">
+      <div class="section-title">
+        <h2>Popular Resorts & Dive Spots</h2>
+        <p>Experience the best accommodations and underwater adventures</p>
+      </div>
+      
+      <div class="destinations-grid">
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="img/eagle.jpeg" alt="Eagle Point Resort">
+            <div class="card-badge">Diving</div>
+          </div>
+          <div class="card-content">
+            <h3>Eagle Point Resort</h3>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>4.5 (128 reviews)</span>
+            </div>
+            <p>A world-class diving destination with stunning ocean views and luxury amenities. Perfect for both beginners and experienced divers.</p>
+            <div class="card-features">
+              <span><i class="fas fa-swimming-pool"></i> Infinity Pool</span>
+              <span><i class="fas fa-utensils"></i> Restaurant</span>
+              <span><i class="fas fa-water"></i> Beachfront</span>
+            </div>
+            <a href="#" class="btn">View Details</a>
+          </div>
+        </div>
+        
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="img/aqua.jpg" alt="Aquaventure Reef Club">
+            <div class="card-badge">Diving</div>
+          </div>
+          <div class="card-content">
+            <h3>Aquaventure Reef Club</h3>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>5.0 (94 reviews)</span>
+            </div>
+            <p>Perfect for scuba diving enthusiasts and marine life lovers with vibrant coral reefs. PADI-certified instructors available.</p>
+            <div class="card-features">
+              <span><i class="fas fa-snorkeling"></i> Snorkeling</span>
+              <span><i class="fas fa-fish"></i> Marine Life</span>
+              <span><i class="fas fa-ship"></i> Boat Tours</span>
+            </div>
+            <a href="#" class="btn">View Details</a>
+          </div>
+        </div>
+        
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="img/amor.png" alt="Amor Laut">
+            <div class="card-badge">Luxury</div>
+          </div>
+          <div class="card-content">
+            <h3>Amor Laut</h3>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <span>4.0 (76 reviews)</span>
+            </div>
+            <p>Private and serene resort with luxury amenities by the sea for a perfect romantic getaway or family vacation.</p>
+            <div class="card-features">
+              <span><i class="fas fa-spa"></i> Spa</span>
+              <span><i class="fas fa-cocktail"></i> Bar</span>
+              <span><i class="fas fa-wifi"></i> Free WiFi</span>
+            </div>
+            <a href="#" class="btn">View Details</a>
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="img/dive.jpeg" alt="Dive Solana Resort">
+            <div class="card-badge">Adventure</div>
+          </div>
+          <div class="card-content">
+            <h3>Dive Solana Resort</h3>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>4.5 (112 reviews)</span>
+            </div>
+            <p>Ideal for diving, snorkeling, and nature-inspired relaxation. Offers packages for groups and solo travelers.</p>
+            <div class="card-features">
+              <span><i class="fas fa-water"></i> Dive Packages</span>
+              <span><i class="fas fa-hiking"></i> Island Tours</span>
+              <span><i class="fas fa-campground"></i> Camping</span>
+            </div>
+            <a href="#" class="btn">View Details</a>
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="img/blue.jpg" alt="Blue Ribbon Dive Resort">
+            <div class="card-badge">Budget</div>
+          </div>
+          <div class="card-content">
+            <h3>Blue Ribbon Dive Resort</h3>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <span>4.0 (89 reviews)</span>
+            </div>
+            <p>Affordable and friendly spot for diving adventures. Great for backpackers and budget-conscious travelers.</p>
+            <div class="card-features">
+              <span><i class="fas fa-dollar-sign"></i> Budget</span>
+              <span><i class="fas fa-users"></i> Group Friendly</span>
+              <span><i class="fas fa-umbrella-beach"></i> Beach Access</span>
+            </div>
+            <a href="#" class="btn">View Details</a>
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="img/philip.jpg" alt="The Philip Ann Resort">
+            <div class="card-badge">Family</div>
+          </div>
+          <div class="card-content">
+            <h3>The Philip Ann Resort</h3>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>5.0 (67 reviews)</span>
+            </div>
+            <p>Luxury resort offering comfort and scenic beachfront views. Perfect for families and large groups.</p>
+            <div class="card-features">
+              <span><i class="fas fa-child"></i> Kid-Friendly</span>
+              <span><i class="fas fa-tv"></i> Entertainment</span>
+              <span><i class="fas fa-concierge-bell"></i> Room Service</span>
+            </div>
+            <a href="#" class="btn">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Food & Drink Section -->
+  <section class="food-section" id="restaurants">
+    <div class="container">
+      <div class="section-title">
+        <h2>Food & Drinks</h2>
+        <p>Savor the flavors of Mabini with fresh seafood and local cuisine</p>
+      </div>
+      
+      <div class="food-categories">
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="seafood">Seafood</button>
+        <button class="category-btn" data-category="filipino">Filipino</button>
+        <button class="category-btn" data-category="international">International</button>
+        <button class="category-btn" data-category="drinks">Drinks & Bars</button>
+      </div>
+      
+      <div class="food-grid">
+        <div class="food-card" data-category="seafood filipino">
+          <div class="food-img">
+            <img src="img/omg.jpg" alt="OMG! Olvida & Myra's Grill">
+          </div>
+          <div class="food-content">
+            <h3>OMG! Olvida & Myra's Grill</h3>
+            <p>Fresh seafood and Filipino favorites with stunning ocean views. Try their famous grilled tuna belly and sinigang na hipon.</p>
+            <div class="food-tags">
+              <span class="food-tag">Seafood</span>
+              <span class="food-tag">Filipino Cuisine</span>
+              <span class="food-tag">Ocean View</span>
+            </div>
+            <div class="food-info">
+              <div class="food-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>4.5</span>
+              </div>
+              <div class="food-price">₱200 - ₱500</div>
+            </div>
+            <div class="restaurant-info">
+              <p><i class="fas fa-clock"></i> 7AM - 10PM Daily</p>
+              <p><i class="fas fa-map-marker-alt"></i> Anilao, Mabini</p>
+            </div>
+            <a href="#" class="btn food-btn">View Menu</a>
+          </div>
+        </div>
+        
+        <div class="food-card" data-category="filipino international">
+          <div class="food-img">
+            <img src="img/fridos.jpg" alt="Frido's">
+          </div>
+          <div class="food-content">
+            <h3>Frido's</h3>
+            <p>Cozy spot serving international and Filipino dishes. Known for their burgers, sizzling plates, and refreshing shakes.</p>
+            <div class="food-tags">
+              <span class="food-tag">Filipino Cuisine</span>
+              <span class="food-tag">International</span>
+              <span class="food-tag">Family Friendly</span>
+            </div>
+            <div class="food-info">
+              <div class="food-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <span>4.0</span>
+              </div>
+              <div class="food-price">₱150 - ₱400</div>
+            </div>
+            <div class="restaurant-info">
+              <p><i class="fas fa-clock"></i> 8AM - 9PM Daily</p>
+              <p><i class="fas fa-map-marker-alt"></i> Mabini Town Proper</p>
+            </div>
+            <a href="#" class="btn food-btn">View Menu</a>
+          </div>
+        </div>
+        
+        <div class="food-card" data-category="seafood drinks">
+          <div class="food-img">
+            <img src="img/shark.jpg" alt="Anilao Shark Bait Bar & Grill">
+          </div>
+          <div class="food-content">
+            <h3>Anilao Shark Bait Bar & Grill</h3>
+            <p>Beachfront bar perfect for sunset drinks and grilled specialties. Lively atmosphere with live music on weekends.</p>
+            <div class="food-tags">
+              <span class="food-tag">Seafood</span>
+              <span class="food-tag">Bar & Grill</span>
+              <span class="food-tag">Live Music</span>
+            </div>
+            <div class="food-info">
+              <div class="food-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>5.0</span>
+              </div>
+              <div class="food-price">₱250 - ₱600</div>
+            </div>
+            <div class="restaurant-info">
+              <p><i class="fas fa-clock"></i> 10AM - 12AM Daily</p>
+              <p><i class="fas fa-map-marker-alt"></i> Anilao Beachfront</p>
+            </div>
+            <a href="#" class="btn food-btn">View Menu</a>
+          </div>
+        </div>
+        
+        <div class="food-card" data-category="drinks">
+          <div class="food-img">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Beachside Cafés">
+          </div>
+          <div class="food-content">
+            <h3>Beachside Cafés</h3>
+            <p>Various small cafés along the coast offering snacks, coffee, and refreshing beverages with stunning sea views.</p>
+            <div class="food-tags">
+              <span class="food-tag">Coffee</span>
+              <span class="food-tag">Snacks</span>
+              <span class="food-tag">Beach View</span>
+            </div>
+            <div class="food-info">
+              <div class="food-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>4.5</span>
+              </div>
+              <div class="food-price">₱80 - ₱250</div>
+            </div>
+            <div class="restaurant-info">
+              <p><i class="fas fa-clock"></i> Varies by location</p>
+              <p><i class="fas fa-map-marker-alt"></i> Various Beach Areas</p>
+            </div>
+            <a href="#" class="btn food-btn">Find Locations</a>
+          </div>
+        </div>
+        
+        <div class="food-card" data-category="seafood filipino">
+          <div class="food-img">
+            <img src="https://images.unsplash.com/photo-1563379091339-03246963d96f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Seafood Market">
+          </div>
+          <div class="food-content">
+            <h3>Mabini Seafood Market</h3>
+            <p>Fresh catch of the day straight from local fishermen. Choose your seafood and have it cooked to your preference.</p>
+            <div class="food-tags">
+              <span class="food-tag">Fresh Seafood</span>
+              <span class="food-tag">Market Style</span>
+              <span class="food-tag">Local Experience</span>
+            </div>
+            <div class="food-info">
+              <div class="food-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <span>4.0</span>
+              </div>
+              <div class="food-price">₱150 - ₱800</div>
+            </div>
+            <div class="restaurant-info">
+              <p><i class="fas fa-clock"></i> 6AM - 8PM Daily</p>
+              <p><i class="fas fa-map-marker-alt"></i> Mabini Port Area</p>
+            </div>
+            <a href="#" class="btn food-btn">Visit Market</a>
+          </div>
+        </div>
+        
+        <div class="food-card" data-category="international drinks">
+          <div class="food-img">
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Sunset Bar">
+          </div>
+          <div class="food-content">
+            <h3>Sunset Bar & Restaurant</h3>
+            <p>Perfect spot for sunset cocktails and international cuisine. Enjoy panoramic views of the ocean while dining.</p>
+            <div class="food-tags">
+              <span class="food-tag">International</span>
+              <span class="food-tag">Cocktails</span>
+              <span class="food-tag">Sunset Views</span>
+            </div>
+            <div class="food-info">
+              <div class="food-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>4.5</span>
+              </div>
+              <div class="food-price">₱300 - ₱800</div>
+            </div>
+            <div class="restaurant-info">
+              <p><i class="fas fa-clock"></i> 3PM - 11PM Daily</p>
+              <p><i class="fas fa-map-marker-alt"></i> Cliffside, Anilao</p>
+            </div>
+            <a href="#" class="btn food-btn">View Menu</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="featured-destinations">
+    <div class="container">
+      <div class="section-title">
+        <h2>Explore Mabini</h2>
+        <p>Find your way around our beautiful coastal town</p>
+      </div>
+      
+      <div class="map-container">
+        <div id="mabini-map"></div>
+        <div class="map-controls">
+          <div class="map-legend">
+            <h4>Legend</h4>
+            <div class="legend-item">
+              <span class="legend-icon resort"></span>
+              <span>Resorts</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-icon diving"></span>
+              <span>Dive Spots</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-icon restaurant"></span>
+              <span>Restaurants</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-icon landmark"></span>
+              <span>Landmarks</span>
+            </div>
+          </div>
+          <div class="map-search">
+            <input type="text" id="map-search" placeholder="Search locations...">
+            <button id="search-btn"><i class="fas fa-search"></i></button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="location-tips">
+        <div class="tip-card">
+          <i class="fas fa-car"></i>
+          <h4>Getting Around</h4>
+          <p>Tricycles are the main mode of transportation. You can rent one for the day or use them per ride.</p>
+        </div>
+        <div class="tip-card">
+          <i class="fas fa-sun"></i>
+          <h4>Best Time to Visit</h4>
+          <p>December to May offers the best weather for beach activities and diving.</p>
+        </div>
+        <div class="tip-card">
+          <i class="fas fa-language"></i>
+          <h4>Language</h4>
+          <p>Tagalog is widely spoken, but English is commonly understood in tourist areas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-content">
+        <h2>Ready to Explore Mabini?</h2>
+        <p>Book your stay at one of our beautiful resorts or contact us for personalized recommendations</p>
+        <div class="cta-buttons">
+          <a href="info.html" class="btn">Contact Us</a>
+          <a href="things.html" class="btn btn-secondary">Things to Do</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h3>Mabini Tourism</h3>
+          <p>Your gateway to pristine beaches and world-class diving in Batangas, Philippines.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places to Visit</a></li>
+            <li><a href="overview.html">Overview</a></li>
+            <li><a href="things.html">Things to Do</a></li>
+            <li><a href="info.html">Travel Info</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Mabini, Batangas, Philippines</p>
+          <p><i class="fas fa-phone"></i> +63 936 3819 654</p>
+          <p><i class="fas fa-envelope"></i> info@mabinibatangas.com</p>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Mabini Tourism. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" 
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" 
+          crossorigin=""></script>
+          
+  <script src="script.js"></script>
+</body>
+</html>

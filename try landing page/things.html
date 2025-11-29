@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mabini Tourism - Things to Do</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header id="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"></div>
+        <span>Mabini</span>
+      </a>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
+      
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="places.html">Places to Visit</a></li>
+          <li><a href="overview.html">Overview</a></li>
+          <li><a href="things.html" class="active">Things to Do</a></li>
+          <li><a href="info.html">Info</a></li>
+        </ul>
+      </nav>
+      
+      <div class="login">
+        <button onclick="location.href='signin.html'">Sign In</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80')"></div>
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content">
+      <h1>Experience Mabini's Adventures</h1>
+      <p>From underwater wonders to mountain peaks, discover unforgettable experiences in Batangas' paradise</p>
+      <div class="hero-btns">
+        <a href="#activities" class="btn">View Activities</a>
+        <a href="#guides" class="btn btn-secondary">Find Guides</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Activities -->
+  <section class="featured-destinations" id="activities">
+    <div class="container">
+      <div class="section-title">
+        <h2>Top Activities in Mabini</h2>
+        <p>Discover exciting adventures and relaxing experiences</p>
+      </div>
+      
+      <div class="destinations-grid">
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Scuba Diving">
+            <div class="card-badge">Water Sports</div>
+          </div>
+          <div class="card-content">
+            <h3>Scuba Diving & Snorkeling</h3>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>4.5 (342 reviews)</span>
+            </div>
+            <p>Explore vibrant coral reefs and diverse marine life in Anilao, known as the birthplace of scuba diving in the Philippines.</p>
+            <div class="card-features">
+              <span><i class="fas fa-water"></i> Marine Life</span>
+              <span><i class="fas fa-camera"></i> Underwater Photography</span>
+              <span><i class="fas fa-fish"></i> Coral Reefs</span>
+            </div>
+            <div class="activity-info">
+              <div class="activity-duration">
+                <i class="fas fa-clock"></i> 2-4 hours
+              </div>
+              <div class="activity-difficulty">
+                <i class="fas fa-signal"></i> Beginner to Advanced
+              </div>
+            </div>
+            <a href="#" class="btn">Book Experience</a>
+          </div>
+        </div>
+        
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Beach Hopping">
+            <div class="card-badge">Relaxation</div>
+          </div>
+          <div class="card-content">
+            <h3>Beach Hopping</h3>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>5.0 (218 reviews)</span>
+            </div>
+            <p>Discover pristine beaches and hidden coves along Mabini's coastline. Perfect for swimming, sunbathing, and picnics.</p>
+            <div class="card-features">
+              <span><i class="fas fa-umbrella-beach"></i> White Sand</span>
+              <span><i class="fas fa-sun"></i> Sunbathing</span>
+              <span><i class="fas fa-swimmer"></i> Swimming</span>
+            </div>
+            <div class="activity-info">
+              <div class="activity-duration">
+                <i class="fas fa-clock"></i> Half day
+              </div>
+              <div class="activity-difficulty">
+                <i class="fas fa-signal"></i> Easy
+              </div>
+            </div>
+            <a href="#" class="btn">Explore Beaches</a>
+          </div>
+        </div>
+        
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Mountain Hiking">
+            <div class="card-badge">Adventure</div>
+          </div>
+          <div class="card-content">
+            <h3>Mt. Gulugod Baboy Hike</h3>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <span>4.0 (189 reviews)</span>
+            </div>
+            <p>Climb to the summit for breathtaking 360-degree views of Batangas coastline and nearby islands.</p>
+            <div class="card-features">
+              <span><i class="fas fa-mountain"></i> Summit Views</span>
+              <span><i class="fas fa-camera"></i> Photography</span>
+              <span><i class="fas fa-hiking"></i> Nature Trek</span>
+            </div>
+            <div class="activity-info">
+              <div class="activity-duration">
+                <i class="fas fa-clock"></i> 3-5 hours
+              </div>
+              <div class="activity-difficulty">
+                <i class="fas fa-signal"></i> Moderate
+              </div>
+            </div>
+            <a href="#" class="btn">Join a Hike</a>
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Food Trips">
+            <div class="card-badge">Culinary</div>
+          </div>
+          <div class="card-content">
+            <h3>Food Trips & Local Grills</h3>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>4.5 (276 reviews)</span>
+            </div>
+            <p>Savor fresh seafood and local delicacies at beachfront grills and restaurants with stunning ocean views.</p>
+            <div class="card-features">
+              <span><i class="fas fa-utensils"></i> Local Cuisine</span>
+              <span><i class="fas fa-fish"></i> Fresh Seafood</span>
+              <span><i class="fas fa-cocktail"></i> Beachfront Dining</span>
+            </div>
+            <div class="activity-info">
+              <div class="activity-duration">
+                <i class="fas fa-clock"></i> 1-3 hours
+              </div>
+              <div class="activity-difficulty">
+                <i class="fas fa-signal"></i> Easy
+              </div>
+            </div>
+            <a href="#" class="btn">Food Tour</a>
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Island Hopping">
+            <div class="card-badge">Adventure</div>
+          </div>
+          <div class="card-content">
+            <h3>Island Hopping</h3>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>5.0 (154 reviews)</span>
+            </div>
+            <p>Visit nearby islands, snorkel in crystal clear waters, and enjoy secluded beaches only accessible by boat.</p>
+            <div class="card-features">
+              <span><i class="fas fa-ship"></i> Boat Tours</span>
+              <span><i class="fas fa-snorkeling"></i> Snorkeling</span>
+              <span><i class="fas fa-island-tropical"></i> Private Islands</span>
+            </div>
+            <div class="activity-info">
+              <div class="activity-duration">
+                <i class="fas fa-clock"></i> Full day
+              </div>
+              <div class="activity-difficulty">
+                <i class="fas fa-signal"></i> Easy
+              </div>
+            </div>
+            <a href="#" class="btn">Book Tour</a>
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1540202403-a2c2908e9c5e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Sunset Watching">
+            <div class="card-badge">Relaxation</div>
+          </div>
+          <div class="card-content">
+            <h3>Sunset Watching</h3>
+            <div class="card-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>4.5 (203 reviews)</span>
+            </div>
+            <p>Experience breathtaking sunsets over the ocean from various vantage points along Mabini's coastline.</p>
+            <div class="card-features">
+              <span><i class="fas fa-sun"></i> Golden Hour</span>
+              <span><i class="fas fa-camera"></i> Photography</span>
+              <span><i class="fas fa-cocktail"></i> Sunset Drinks</span>
+            </div>
+            <div class="activity-info">
+              <div class="activity-duration">
+                <i class="fas fa-clock"></i> 1-2 hours
+              </div>
+              <div class="activity-difficulty">
+                <i class="fas fa-signal"></i> Easy
+              </div>
+            </div>
+            <a href="#" class="btn">Best Spots</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activity Categories -->
+  <section class="features">
+    <div class="container">
+      <div class="section-title">
+        <h2>Activity Categories</h2>
+        <p>Find your perfect adventure based on your interests</p>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-water"></i>
+          </div>
+          <h3>Water Activities</h3>
+          <p>Diving, snorkeling, swimming, and island hopping in crystal clear waters.</p>
+          <ul class="activity-list">
+            <li>Scuba Diving</li>
+            <li>Snorkeling</li>
+            <li>Island Hopping</li>
+            <li>Swimming</li>
+          </ul>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-hiking"></i>
+          </div>
+          <h3>Land Adventures</h3>
+          <p>Hiking, sightseeing, and exploring Mabini's natural landscapes.</p>
+          <ul class="activity-list">
+            <li>Mountain Hiking</li>
+            <li>Beach Hopping</li>
+            <li>Nature Walks</li>
+            <li>Sightseeing</li>
+          </ul>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-utensils"></i>
+          </div>
+          <h3>Food & Culture</h3>
+          <p>Local cuisine, cultural experiences, and culinary adventures.</p>
+          <ul class="activity-list">
+            <li>Food Tours</li>
+            <li>Local Grills</li>
+            <li>Cooking Classes</li>
+            <li>Cultural Sites</li>
+          </ul>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-spa"></i>
+          </div>
+          <h3>Relaxation</h3>
+          <p>Wellness, spa treatments, and peaceful experiences for rejuvenation.</p>
+          <ul class="activity-list">
+            <li>Beach Relaxation</li>
+            <li>Spa Treatments</li>
+            <li>Sunset Watching</li>
+            <li>Yoga Sessions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guides Section -->
+  <section class="featured-destinations" id="guides">
+    <div class="container">
+      <div class="section-title">
+        <h2>Local Guides & Tour Operators</h2>
+        <p>Connect with experienced guides for your Mabini adventure</p>
+      </div>
+      
+      <div class="guides-container">
+        <div class="guide-card">
+          <div class="guide-img">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="Dive Master Juan">
+          </div>
+          <div class="guide-content">
+            <h3>Dive Master Juan</h3>
+            <div class="guide-specialty">
+              <span class="specialty-tag">Scuba Diving</span>
+              <span class="specialty-tag">Snorkeling</span>
+            </div>
+            <p>PADI-certified dive master with 10+ years of experience exploring Anilao's underwater wonders.</p>
+            <div class="guide-rating">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>4.7 (128 reviews)</span>
+              </div>
+            </div>
+            <div class="guide-languages">
+              <span>English</span>
+              <span>Tagalog</span>
+            </div>
+            <a href="#" class="btn">Contact Guide</a>
+          </div>
+        </div>
+        
+        <div class="guide-card">
+          <div class="guide-img">
+            <img src="https://images.unsplash.com/photo-1580519542036-c47de6196ba5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" alt="Hiking Guide Maria">
+          </div>
+          <div class="guide-content">
+            <h3>Hiking Guide Maria</h3>
+            <div class="guide-specialty">
+              <span class="specialty-tag">Mountain Hiking</span>
+              <span class="specialty-tag">Nature Tours</span>
+            </div>
+            <p>Local hiking expert specializing in Mt. Gulugod Baboy and other scenic trails in Mabini.</p>
+            <div class="guide-rating">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>5.0 (94 reviews)</span>
+              </div>
+            </div>
+            <div class="guide-languages">
+              <span>English</span>
+              <span>Tagalog</span>
+              <span>Basic Japanese</span>
+            </div>
+            <a href="#" class="btn">Contact Guide</a>
+          </div>
+        </div>
+        
+        <div class="guide-card">
+          <div class="guide-img">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Island Tour Guide Rico">
+          </div>
+          <div class="guide-content">
+            <h3>Island Tour Guide Rico</h3>
+            <div class="guide-specialty">
+              <span class="specialty-tag">Island Hopping</span>
+              <span class="specialty-tag">Boat Tours</span>
+            </div>
+            <p>Expert boat operator and guide for island hopping adventures to Mabini's best spots.</p>
+            <div class="guide-rating">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <span>4.0 (76 reviews)</span>
+              </div>
+            </div>
+            <div class="guide-languages">
+              <span>English</span>
+              <span>Tagalog</span>
+            </div>
+            <a href="#" class="btn">Contact Guide</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seasonal Activities -->
+  <section class="features" style="background: var(--light);">
+    <div class="container">
+      <div class="section-title">
+        <h2>Seasonal Activities</h2>
+        <p>Plan your visit based on the best time for each experience</p>
+      </div>
+      
+      <div class="seasonal-activities">
+        <div class="season-card">
+          <h3>Dry Season<br>(Dec - May)</h3>
+          <div class="season-icon">
+            <i class="fas fa-sun"></i>
+          </div>
+          <ul>
+            <li>Best for diving and snorkeling</li>
+            <li>Ideal beach weather</li>
+            <li>Perfect for island hopping</li>
+            <li>Great for hiking</li>
+          </ul>
+        </div>
+        
+        <div class="season-card">
+          <h3>Rainy Season<br>(Jun - Nov)</h3>
+          <div class="season-icon">
+            <i class="fas fa-cloud-rain"></i>
+          </div>
+          <ul>
+            <li>Fewer crowds</li>
+            <li>Lower prices</li>
+            <li>Good for indoor activities</li>
+            <li>Cultural experiences</li>
+          </ul>
+        </div>
+        
+        <div class="season-card">
+          <h3>Special Events</h3>
+          <div class="season-icon">
+            <i class="fas fa-calendar-alt"></i>
+          </div>
+          <ul>
+            <li>Anilao Dive Festival (April)</li>
+            <li>Fiesta of Mabini (May)</li>
+            <li>Marine Conservation Week (June)</li>
+            <li>Christmas Celebrations (Dec)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-content">
+        <h2>Ready for Your Mabini Adventure?</h2>
+        <p>Book your activities, connect with local guides, or get personalized recommendations for your trip</p>
+        <div class="cta-buttons">
+          <a href="info.html" class="btn">Contact Us</a>
+          <a href="places.html" class="btn btn-secondary">Find Accommodations</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h3>Mabini Tourism</h3>
+          <p>Your gateway to pristine beaches and world-class diving in Batangas, Philippines.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places to Visit</a></li>
+            <li><a href="overview.html">Overview</a></li>
+            <li><a href="things.html">Things to Do</a></li>
+            <li><a href="info.html">Travel Info</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Mabini, Batangas, Philippines</p>
+          <p><i class="fas fa-phone"></i> +63 936 3819 654</p>
+          <p><i class="fas fa-envelope"></i> info@mabinibatangas.com</p>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Mabini Tourism. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

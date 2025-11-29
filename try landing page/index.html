@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mabini Tourism - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header id="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"></div>
+        <span>Mabini</span>
+      </a>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
+      
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="places.html">Places to Visit</a></li>
+          <li><a href="overview.html">Overview</a></li>
+          <li><a href="things.html">Things to Do</a></li>
+          <li><a href="info.html">Info</a></li>
+        </ul>
+      </nav>
+      
+      <div class="login">
+        <button onclick="location.href='signin.html'">Sign In</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content">
+      <h1>Welcome to Mabini, Batangas</h1>
+      <p>Discover pristine beaches, world-class diving, and unforgettable adventures in the Philippines' hidden paradise</p>
+      <div class="hero-btns">
+        <a href="places.html" class="btn">Explore Destinations</a>
+        <a href="things.html" class="btn btn-secondary">Things to Do</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Destinations -->
+  <section class="featured-destinations">
+    <div class="container">
+      <div class="section-title">
+        <h2>Popular Destinations</h2>
+        <p>Discover the best spots in Mabini</p>
+      </div>
+      
+      <div class="destinations-grid">
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="img/eagle.jpeg" alt="Eagle Point Resort">
+          </div>
+          <div class="card-content">
+            <h3>Eagle Point Resort</h3>
+            <p>A world-class diving destination with stunning ocean views and luxury amenities.</p>
+            <a href="places.html" class="btn">Learn More</a>
+          </div>
+        </div>
+        
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="img/aqua.jpg" alt="Aquaventure Reef Club">
+          </div>
+          <div class="card-content">
+            <h3>Aquaventure Reef Club</h3>
+            <p>Perfect for scuba diving enthusiasts and marine life lovers with vibrant coral reefs.</p>
+            <a href="places.html" class="btn">Learn More</a>
+          </div>
+        </div>
+        
+        <div class="destination-card">
+          <div class="card-img">
+            <img src="img/amor.png" alt="Amor Laut">
+          </div>
+          <div class="card-content">
+            <h3>Amor Laut</h3>
+            <p>Private and serene resort with luxury amenities by the sea for a perfect getaway.</p>
+            <a href="places.html" class="btn">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Visit Mabini?</h2>
+        <p>Experience the best of Batangas</p>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-water"></i>
+          </div>
+          <h3>Exceptional Diving</h3>
+          <p>Explore over 40 dive sites with tropical fish, turtles, and colorful corals.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-umbrella-beach"></i>
+          </div>
+          <h3>Serene Beaches</h3>
+          <p>Relax on white-sand shores perfect for sunset watching and water sports.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <h3>Eco-Tourism</h3>
+          <p>Protected marine sanctuaries promote sustainable travel and conservation.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-utensils"></i>
+          </div>
+          <h3>Culinary Delights</h3>
+          <p>Savor fresh seafood and local Batangas cuisine at beachside eateries.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-title">
+        <h2>What Visitors Say</h2>
+        <p>Hear from our happy travelers</p>
+      </div>
+      
+      <div class="testimonials-slider">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial">
+            <div class="testimonial-img">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Maria Santos">
+            </div>
+            <p class="testimonial-text">"Mabini exceeded all my expectations! The diving was incredible, and the beaches were pristine. Can't wait to return!"</p>
+            <p class="testimonial-author">Maria Santos</p>
+          </div>
+          
+          <div class="testimonial">
+            <div class="testimonial-img">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Reyes">
+            </div>
+            <p class="testimonial-text">"The perfect getaway from Manila. The resorts were amazing, and the food was delicious. Highly recommended!"</p>
+            <p class="testimonial-author">John Reyes</p>
+          </div>
+          
+          <div class="testimonial">
+            <div class="testimonial-img">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Anna Lopez">
+            </div>
+            <p class="testimonial-text">"We had the most wonderful family vacation in Mabini. The kids loved snorkeling and the friendly locals."</p>
+            <p class="testimonial-author">Anna Lopez</p>
+          </div>
+        </div>
+        
+        <div class="slider-nav" id="sliderNav">
+          <div class="slider-dot active" data-index="0"></div>
+          <div class="slider-dot" data-index="1"></div>
+          <div class="slider-dot" data-index="2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-content">
+        <h2>Stay Updated</h2>
+        <p>Subscribe to our newsletter for the latest travel tips and exclusive offers</p>
+        
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h3>Mabini Tourism</h3>
+          <p>Your gateway to pristine beaches and world-class diving in Batangas, Philippines.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places to Visit</a></li>
+            <li><a href="overview.html">Overview</a></li>
+            <li><a href="things.html">Things to Do</a></li>
+            <li><a href="info.html">Travel Info</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Mabini, Batangas, Philippines</p>
+          <p><i class="fas fa-phone"></i> +63 936 3819 654</p>
+          <p><i class="fas fa-envelope"></i> info@mabinibatangas.com</p>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Mabini Tourism. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

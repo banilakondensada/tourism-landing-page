@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mabini Tourism - Travel Information</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header id="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"></div>
+        <span>Mabini</span>
+      </a>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
+      
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="places.html">Places to Visit</a></li>
+          <li><a href="overview.html">Overview</a></li>
+          <li><a href="things.html">Things to Do</a></li>
+          <li><a href="info.html" class="active">Info</a></li>
+        </ul>
+      </nav>
+      
+      <div class="login">
+        <button onclick="location.href='signin.html'">Sign In</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80')"></div>
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content">
+      <h1>Travel Information</h1>
+      <p>Everything you need to know for your perfect trip to Mabini, Batangas</p>
+      <div class="hero-btns">
+        <a href="#transportation" class="btn">Getting Here</a>
+        <a href="#contact" class="btn btn-secondary">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transportation Section -->
+  <section class="featured-destinations" id="transportation">
+    <div class="container">
+      <div class="section-title">
+        <h2>How to Get to Mabini</h2>
+        <p>Multiple transportation options from Manila and nearby areas</p>
+      </div>
+      
+      <div class="transportation-options">
+        <div class="transport-card">
+          <div class="transport-icon">
+            <i class="fas fa-bus"></i>
+          </div>
+          <h3>By Bus</h3>
+          <div class="transport-details">
+            <div class="detail-item">
+              <span class="detail-label">Duration:</span>
+              <span class="detail-value">2-3 hours</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Cost:</span>
+              <span class="detail-value">₱200 - ₱300</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">From:</span>
+              <span class="detail-value">Manila (Buendia/Pasay)</span>
+            </div>
+          </div>
+          <p>Take a bus bound for Batangas Grand Terminal from Buendia or Pasay. From Batangas Grand Terminal, take a jeepney or van to Mabini.</p>
+          <ul class="transport-tips">
+            <li>Look for buses with "Batangas Grand Terminal" signage</li>
+            <li>First trip: 4:00 AM, Last trip: 10:00 PM</li>
+            <li>Frequency: Every 30 minutes</li>
+          </ul>
+        </div>
+        
+        <div class="transport-card">
+          <div class="transport-icon">
+            <i class="fas fa-car"></i>
+          </div>
+          <h3>By Private Vehicle</h3>
+          <div class="transport-details">
+            <div class="detail-item">
+              <span class="detail-label">Duration:</span>
+              <span class="detail-value">2-2.5 hours</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Route:</span>
+              <span class="detail-value">SLEX → STAR Tollway</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Toll Fee:</span>
+              <span class="detail-value">₱250 - ₱300</span>
+            </div>
+          </div>
+          <p>Take SLEX and exit at Sto. Tomas, Batangas. Continue to STAR Tollway and exit at Batangas City. Follow signs to Mabini.</p>
+          <ul class="transport-tips">
+            <li>Best for groups and families</li>
+            <li>More flexibility with schedule</li>
+            <li>Parking available at most resorts</li>
+          </ul>
+        </div>
+        
+        <div class="transport-card">
+          <div class="transport-icon">
+            <i class="fas fa-shuttle-van"></i>
+          </div>
+          <h3>By Van</h3>
+          <div class="transport-details">
+            <div class="detail-item">
+              <span class="detail-label">Duration:</span>
+              <span class="detail-value">2-2.5 hours</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Cost:</span>
+              <span class="detail-value">₱250 - ₱350</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">From:</span>
+              <span class="detail-value">Various terminals in Manila</span>
+            </div>
+          </div>
+          <p>UV Express vans are available from terminals in Pasay, Alabang, and other locations. Faster but slightly more expensive than buses.</p>
+          <ul class="transport-tips">
+            <li>Faster travel time than buses</li>
+            <li>Can be chartered for groups</li>
+            <li>Limited luggage space</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="route-map">
+        <h3>Travel Route from Manila</h3>
+        <div class="map-visual">
+          <div class="route-step">
+            <div class="step-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="step-content">
+              <h4>Start: Manila</h4>
+              <p>Various terminals available</p>
+            </div>
+          </div>
+          <div class="route-step">
+            <div class="step-icon">
+              <i class="fas fa-road"></i>
+            </div>
+            <div class="step-content">
+              <h4>SLEX → STAR Tollway</h4>
+              <p>Approximately 1.5 hours</p>
+            </div>
+          </div>
+          <div class="route-step">
+            <div class="step-icon">
+              <i class="fas fa-city"></i>
+            </div>
+            <div class="step-content">
+              <h4>Batangas City</h4>
+              <p>Transfer point for public transport</p>
+            </div>
+          </div>
+          <div class="route-step">
+            <div class="step-icon">
+              <i class="fas fa-flag-checkered"></i>
+            </div>
+            <div class="step-content">
+              <h4>Destination: Mabini</h4>
+              <p>Welcome to paradise!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best Time to Visit -->
+  <section class="features">
+    <div class="container">
+      <div class="section-title">
+        <h2>Best Time to Visit</h2>
+        <p>Plan your trip according to weather and seasonal activities</p>
+      </div>
+      
+      <div class="season-guide">
+        <div class="season-period">
+          <h3>Dry Season (December - May)</h3>
+          <div class="season-highlight best">
+            <i class="fas fa-sun"></i>
+            <span>Recommended</span>
+          </div>
+          <div class="season-details">
+            <div class="weather-info">
+              <div class="weather-stat">
+                <span class="stat-label">Temperature</span>
+                <span class="stat-value">25°C - 32°C</span>
+              </div>
+              <div class="weather-stat">
+                <span class="stat-label">Rainfall</span>
+                <span class="stat-value">Low</span>
+              </div>
+              <div class="weather-stat">
+                <span class="stat-label">Humidity</span>
+                <span class="stat-value">Moderate</span>
+              </div>
+            </div>
+            <p>Perfect for beach activities, diving, and island hopping. Clear skies and calm seas make this the ideal time for water activities.</p>
+            <ul class="season-activities">
+              <li><i class="fas fa-check"></i> Optimal diving conditions</li>
+              <li><i class="fas fa-check"></i> Beach relaxation</li>
+              <li><i class="fas fa-check"></i> Island hopping tours</li>
+              <li><i class="fas fa-check"></i> Mountain hiking</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="season-period">
+          <h3>Rainy Season (June - November)</h3>
+          <div class="season-highlight fair">
+            <i class="fas fa-cloud-rain"></i>
+            <span>Fair</span>
+          </div>
+          <div class="season-details">
+            <div class="weather-info">
+              <div class="weather-stat">
+                <span class="stat-label">Temperature</span>
+                <span class="stat-value">24°C - 30°C</span>
+              </div>
+              <div class="weather-stat">
+                <span class="stat-label">Rainfall</span>
+                <span class="stat-value">High</span>
+              </div>
+              <div class="weather-stat">
+                <span class="stat-label">Humidity</span>
+                <span class="stat-value">High</span>
+              </div>
+            </div>
+            <p>Fewer tourists and lower prices, but some water activities may be limited due to weather conditions. Perfect for indoor activities and cultural experiences.</p>
+            <ul class="season-activities">
+              <li><i class="fas fa-check"></i> Lower accommodation rates</li>
+              <li><i class="fas fa-check"></i> Fewer crowds</li>
+              <li><i class="fas fa-times"></i> Limited diving days</li>
+              <li><i class="fas fa-check"></i> Cultural experiences</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="monthly-guide">
+        <h3>Monthly Weather Guide</h3>
+        <div class="months-grid">
+          <div class="month-card">
+            <h4>Jan - Feb</h4>
+            <div class="weather-indicator excellent"></div>
+            <p>Coolest months, perfect for all activities</p>
+          </div>
+          <div class="month-card">
+            <h4>Mar - May</h4>
+            <div class="weather-indicator good"></div>
+            <p>Hot and dry, great for beach activities</p>
+          </div>
+          <div class="month-card">
+            <h4>Jun - Aug</h4>
+            <div class="weather-indicator fair"></div>
+            <p>Start of rainy season, occasional showers</p>
+          </div>
+          <div class="month-card">
+            <h4>Sep - Nov</h4>
+            <div class="weather-indicator poor"></div>
+            <p>Peak of rainy season, plan indoor activities</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Travel Tips -->
+  <section class="featured-destinations">
+    <div class="container">
+      <div class="section-title">
+        <h2>Travel Tips & Essentials</h2>
+        <p>Important information for a smooth and enjoyable trip</p>
+      </div>
+      
+      <div class="travel-tips-grid">
+        <div class="tip-category">
+          <h3><i class="fas fa-suitcase"></i> What to Pack</h3>
+          <ul>
+            <li>Light clothing and swimwear</li>
+            <li>Beach towel and sunscreen</li>
+            <li>Water shoes for rocky beaches</li>
+            <li>Underwater camera for diving</li>
+            <li>Light jacket for evenings</li>
+            <li>Personal medications</li>
+          </ul>
+        </div>
+        
+        <div class="tip-category">
+          <h3><i class="fas fa-money-bill-wave"></i> Money Matters</h3>
+          <ul>
+            <li>Currency: Philippine Peso (₱)</li>
+            <li>ATMs available in town proper</li>
+            <li>Credit cards accepted in resorts</li>
+            <li>Bring cash for local markets</li>
+            <li>Average meal: ₱150 - ₱500</li>
+            <li>Tricycle fare: ₱20 - ₱100</li>
+          </ul>
+        </div>
+        
+        <div class="tip-category">
+          <h3><i class="fas fa-language"></i> Language & Culture</h3>
+          <ul>
+            <li>Official language: Filipino (Tagalog)</li>
+            <li>English widely understood</li>
+            <li>Friendly and hospitable locals</li>
+            <li>Respect local customs and traditions</li>
+            <li>Modest dress when outside beach areas</li>
+            <li>Simple greetings appreciated</li>
+          </ul>
+        </div>
+        
+        <div class="tip-category">
+          <h3><i class="fas fa-shield-alt"></i> Health & Safety</h3>
+          <ul>
+            <li>Drink bottled or purified water</li>
+            <li>Use reef-safe sunscreen</li>
+            <li>Watch out for strong currents</li>
+            <li>Keep valuables secure</li>
+            <li>Emergency number: 117</li>
+            <li>Nearest hospital: Batangas City</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="features" id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>Contact Us</h2>
+        <p>Get in touch for more information or assistance</p>
+      </div>
+      
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Mabini Tourism Office</h3>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Address</h4>
+              <p>Mabini Town Plaza, Mabini, Batangas, Philippines 4202</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+63 936 3819 654</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>info@mabinibatangas.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Office Hours</h4>
+              <p>Monday - Friday: 8:00 AM - 5:00 PM</p>
+              <p>Saturday: 8:00 AM - 12:00 PM</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form">
+          <h3>Send us a Message</h3>
+          <form id="infoContactForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select a topic</option>
+                <option value="general">General Inquiry</option>
+                <option value="accommodation">Accommodation</option>
+                <option value="activities">Activities & Tours</option>
+                <option value="transportation">Transportation</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="featured-destinations">
+    <div class="container">
+      <div class="section-title">
+        <h2>Frequently Asked Questions</h2>
+        <p>Quick answers to common questions about visiting Mabini</p>
+      </div>
+      
+      <div class="faq-container">
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Do I need to book accommodations in advance?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>During peak season (December-May), we highly recommend booking in advance as resorts can get fully booked. During off-peak season, you may find availability with short notice, but booking ahead is still advised for the best options.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Is Mabini suitable for families with children?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes, Mabini is family-friendly with many resorts offering kid-friendly pools and activities. However, always supervise children near the water as some beaches have sudden drop-offs.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>What is the mobile signal and internet connectivity like?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Mobile signal is generally good in the town proper and most resort areas. However, signal may be weak in some remote beaches. Most resorts offer WiFi, but speeds may vary.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Are there medical facilities in Mabini?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>There are clinics and small hospitals in Mabini for minor medical needs. For serious medical emergencies, the nearest full-service hospital is in Batangas City, approximately 45 minutes away.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Can I rent diving equipment in Mabini?</h3>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes, most dive resorts offer equipment rental. It's recommended to book in advance, especially for groups. Many resorts also have PADI-certified instructors for diving courses.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h3>Mabini Tourism</h3>
+          <p>Your gateway to pristine beaches and world-class diving in Batangas, Philippines.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places to Visit</a></li>
+            <li><a href="overview.html">Overview</a></li>
+            <li><a href="things.html">Things to Do</a></li>
+            <li><a href="info.html">Travel Info</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Mabini, Batangas, Philippines</p>
+          <p><i class="fas fa-phone"></i> +63 936 3819 654</p>
+          <p><i class="fas fa-envelope"></i> info@mabinibatangas.com</p>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Mabini Tourism. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
